@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Enunciado 1: dos columnas ===== */
+.wrapper {
+  width: 1024px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.columnaIzq {
+  width: 204px;
+  float: left;
+}
+
+.columnaIzq img {
+  display: block;
+  width: 100px;
+  margin: 0 auto;
+}
+
+.columnaIzq ul {
+  list-style: none;
+  border-top: 1px solid black;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.columnaIzq ul li a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+}
+
+.columnaIzq ul li a:hover {
+  color: gray;
+}
+
+.columnaDch {
+  width: 779px;
+  height: 500px;
+  float: left;
+  color: slategray;
+  text-align: justify;
+  border-left: 1px solid gray;
+  padding: 20px;
+}
+
+/* ===== Enunciado 3: menú navbar (pagina1.html) ===== */
+body.pagina-menu {
+  background-color: #f4f4f4;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 15px 30px;
+  color: #ffffff;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.navbar .nav-links li {
+  margin-left: 20px;
+}
+
+.navbar .nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 4px;
+  padding: 8px 12px;
+  transition: background-color 0.3s;
+}
+
+.navbar .nav-links li a:hover {
+  background-color: #007bff;
+}
+
+/* ===== Enunciado 2: formulario de contacto (pagina2.html) ===== */
+body.pagina-contacto {
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.principal {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 450px;
+  padding: 30px;
+}
+
+.principal h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+form textarea {
+  height: 120px;
+  resize: none;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.6);
+}
+
+.btn-enviar {
+  width: 100%;
+  background-color: #2ecc71;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #239b56;
+  position: relative;
+  top: 0;
+  transition: top 0.1s ease, box-shadow 0.1s ease, background-color 0.2s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #27ae60;
+}
+
+.btn-enviar:active {
+  top: 4px;
+  box-shadow: 0 2px 0 #239b56;
+}
